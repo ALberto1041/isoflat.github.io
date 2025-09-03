@@ -1,0 +1,31 @@
+{
+  "themes": {
+    "女性话题": {
+      "angles": ["语言规训", "公共空间体验", "身体与工作双重标准"],
+      "hotwords": ["结构性压力", "边界", "叙事权"]
+    },
+    "原生家庭": {
+      "angles": ["控制/反控制", "债务化亲情", "沉默策略"],
+      "hotwords": ["界限", "期待", "沉默"]
+    },
+    "恋爱关系": {
+      "angles": ["边界设定", "权力失衡", "分手后自处"],
+      "hotwords": ["沟通", "信任", "成长"]
+    },
+    "职场晋升": {
+      "angles": ["晋升叙事陷阱", "隐性规则", "可见度管理"],
+      "hotwords": ["效率", "边界", "曝光度"]
+    }
+  },
+  "styles": {
+    "严肃": { "min": 14, "max": 24, "question": "low", "emoji": 0, "tone": "assertive" },
+    "俏皮": { "min": 10, "max": 18, "question": "medium", "emoji": 2, "tone": "playful" },
+    "冷静纪实": { "min": 16, "max": 26, "question": "low", "emoji": 0, "tone": "factual" },
+    "锋利": { "min": 12, "max": 20, "question": "low", "emoji": 1, "tone": "sharp" },
+    "冷幽默": { "min": 12, "max": 22, "question": "medium", "emoji": 1, "tone": "wry" }
+  },
+  "sensitiveWords": {
+    "暴力": ["冲突", "激烈"],
+    "政治": ["公共议题"]
+  }
+}
