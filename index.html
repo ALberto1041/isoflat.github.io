@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>小红书写作助手</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <h1>小红书写作助手</h1>
+    <section id="controls">
+      <label>主题
+        <select id="themeSelect"></select>
+      </label>
+      <label>文风
+        <select id="styleSelect"></select>
+      </label>
+      <label>结构模板
+        <select id="structureSelect">
+          <option value="S1">S1 议题论证</option>
+          <option value="S2">S2 叙事洞见</option>
+          <option value="S3">S3 方法清单</option>
+        </select>
+      </label>
+      <label>长度
+        <select id="lengthSelect">
+          <option value="300">300字</option>
+          <option value="600">600字</option>
+        </select>
+      </label>
+      <label>关键词（逗号分隔）
+        <input type="text" id="keywordsInput" placeholder="输入关键词" />
+      </label>
+      <button id="generateBtn">生成</button>
+      <button id="complyBtn">一键合规化</button>
+      <button id="copyBtn">复制 Markdown</button>
+    </section>
+
+    <section id="editor">
+      <div class="pane">
+        <label>标题(≤20字)
+          <input type="text" id="titleInput" />
+        </label>
+        <label>正文
+          <textarea id="contentInput" rows="12"></textarea>
+        </label>
+      </div>
+      <div class="pane" id="preview"></div>
+    </section>
+
+    <section id="stats"></section>
+
+    <section id="history">
+      <h2>历史记录</h2>
+      <ul id="historyList"></ul>
+    </section>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
